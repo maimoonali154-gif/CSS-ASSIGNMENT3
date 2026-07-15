@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Puddles&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&display=swap');
+
+.header {
+    background-color: #FFB6A6;
+    height: 70px;
+    width: 100%;
+    position: sticky;
+    top: 0px;
+    padding: 20px;
+}
+
+.header img {
+    display: inline-block;
+    position: absolute;
+    left: 20px;
+    top: 15px;
+    height: 60px;
+    width: 50px;
+
+}
+
+.name {
+    position: absolute;
+    display: inline-block;
+    top: 8px;
+    left: 47%;
+    color: rgb(15, 15, 15);
+    font-family: "Rubik Puddles", system-ui;
+    font-weight: bolder;
+}
+
+.link {
+    position: absolute;
+    display: inline-block;
+    top: 35px;
+    left: 40%;
+    color: rgb(19, 19, 18);
+    font-weight: bolder;
+    margin: 30px;
+
+}
+
+ul {
+    list-style-type: none;
+}
+
+li {
+    padding-bottom: 15px;
+    color: rgb(20, 20, 20);
+}
+
+.list {
+    display: inline-block;
+
+}
+
+.content {
+    position: relative;
+    right: 0px;
+    height: 1400px;
+    width: 81%;
+    background-color: #BD4444;
+    float: right;
+}
+
+.box1 {
+    position: absolute;
+    height: 300px;
+    width: 98%;
+    left: 10px;
+    top: 2px;
+    border-radius: 10px;
+    transform: scale(1);
+    transition: 2s;
+}
+
+p {
+    position: absolute;
+    left: 40%;
+    bottom: 5%;
+    text-align: center;
+    font-weight: bold;
+}
+
+#gift {
+    position: absolute;
+    text-align: center;
+    font-weight: bold;
+
+}
+
+.box2 {
+    position: absolute;
+    height: 350px;
+    width: 350px;
+    left: 30px;
+    top: 22%;
+    background-color: antiquewhite;
+    border-radius: 10px;
+}
+
+
+.box3 {
+    position: absolute;
+    height: 350px;
+    width: 350px;
+    right: 39%;
+    top: 22%;
+    background-color: antiquewhite;
+    border-radius: 10px;
+
+}
+
+.box4 {
+    position: absolute;
+    height: 350px;
+    width: 350px;
+    right: 7%;
+    top: 22%;
+    background-color: antiquewhite;
+    border-radius: 10px;
+
+}
+
+.box5 {
+    position: absolute;
+    height: 75px;
+    width: 80%;
+    left: 10%;
+    right: 15%;
+    top: 52%;
+    text-align: center;
+    background-color: rgb(156, 38, 53);
+    border-radius: 10px;
+    font-style: oblique;
+    color: antiquewhite;
+}
+
+.box6 {
+    position: absolute;
+    height: 350px;
+    width: 450px;
+    right: 7%;
+    top: 60%;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.box7 {
+    position: absolute;
+    height: 350px;
+    width: 450px;
+    left: 7%;
+    top: 60%;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.sidebar {
+    width: 19%;
+    height: 1400px;
+    background-color: #F1DEC4;
+    float: left;
+    color: antiquewhite;
+}
+
+.search {
+    width: 150px;
+    background-color: #bce3f3;
+    border-radius: 10px;
+}
+
+button {
+    background-color: #FFB6A6;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+    font-size: xx-large;
+    background-color: #e79886;
+}
+
+.about {
+    position: absolute;
+    top: 70px;
+    left: 100px;
+    right: 100px;
+    text-align: center;
+    font-size: large;
+    font-weight: lighter;
+}
+
+.contact {
+    text-align: center;
+    font-size: xx-large;
+    background-color: #e79886;
+}
+.customer {
+    font-size: large;
+    color: #BD4444;
+}
+.forms{
+   
+    background-color: #F1DEC4;
+}
+#pay{
+  text-align: center;  
+  background-color: #BD4444;
+}
+.payment form{
+    height: 300px;
+    width: 300px;
+    background-color: aliceblue;
+
+}
+footer{
+    height: 100px;
+    width: 100%;
+    position: fixed;
+    bottom: 0px;
+    background-color: aliceblue;
+}
